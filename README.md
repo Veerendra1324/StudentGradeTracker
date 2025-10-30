@@ -25,5 +25,5 @@ The Student Grade Tracker GUI is a Java application that allows users to enter, 
 6. The graphical window will appear for entering and tracking student grades.
 
 ## Author
-Developed by **C Verendra**.
+Developed by **C Veerendra**.
 ```
